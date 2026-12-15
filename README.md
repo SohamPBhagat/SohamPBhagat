@@ -4,6 +4,7 @@ B.Sc. Data Science student at Savitribai Phule Pune University (SPPU), Year 2. I
 
 ## Featured work
 
+- [ForgeAPI](https://forgeapi.org/) - My business, Forge: developer tools, desktop AI, and custom software. Home of Forge ADE, Forge Desktop AI, and Forge IDE, plus an engineering studio that builds for clients.
 - [portfolio-website](https://github.com/SohamPBhagat/portfolio-website) - My personal portfolio, built with Next.js, React, TypeScript, and Tailwind CSS. [Live site](https://portfolio-website-zen-tech6.vercel.app)
 - [forge-studio](https://github.com/SohamPBhagat/forge-studio) - Electron desktop workbench for running multiple AI coding CLI agents in parallel terminals, with Git worktree isolation.
 - [veriflow](https://github.com/SohamPBhagat/veriflow) - Local-first Windows prompt enhancement tool with an independent verification pass, hotkeys, plugins, and MCP support.
